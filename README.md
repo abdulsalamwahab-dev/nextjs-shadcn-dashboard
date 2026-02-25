@@ -37,21 +37,22 @@ http://localhost:3000
 
 🎯 Usage
 This project is a frontend-only dashboard template showcasing:
-Responsive layout design
-Interactive UI components
-Data tables using TanStack Table
-Form validation with Zod
+- Responsive layout design
+- Interactive UI components
+- Data tables using TanStack Table
+- Form validation with Zod
+
 It is ideal for:
-Portfolio demonstrations
-UI/UX showcases
-Dashboard starter templates
-Learning modern frontend architecture
+- Portfolio demonstrations
+- UI/UX showcases
+- Dashboard starter templates
+- Learning modern frontend architecture
 
 🚀 Deployment
 You can easily deploy this project using:
-Vercel (Recommended)
-Netlify
-Any static hosting platform
+- Vercel (Recommended)
+- Netlify
+- Any static hosting platform
 Deployment uses the main branch of your GitHub repository.
 
 👩‍💻 Author
@@ -61,4 +62,3 @@ GitHub: https://github.com/abdulsalamwahab-dev
 
 📄 License
 This project is open-source and free to use.
->>>>>>> e5b11cb24db411331ca1f43cc478e62b57b1f071
